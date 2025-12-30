@@ -1,6 +1,13 @@
 # Automatic Prompt Generator for Designers
 
-An AI-powered web application that helps designers and beginners convert simple ideas into high-quality, professional AI image prompts, with an optional image preview system.
+An AI-powered web tool that converts simple design ideas into professional AI-ready prompts.
+The application is deployed live and accessible via a public URL.
+
+---
+
+## 🌐 Live Website
+https://automatic-prompt-generator.onrender.com 
+(You can access and test the project live using the above link)
 
 ---
 
